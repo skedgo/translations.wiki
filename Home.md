@@ -56,18 +56,18 @@ If it's unclear what the context of the 'Internal Key' and the comment doesn't h
 
 The files are a list of items which need to be translated where each item has the following structure:
 
-    <!-- Comment meant to help to translate */
+    <!-- Comment meant to help to translate -->
     <string name="key">Translation</string>
 
 For example:
 
-    <!-- Comment meant to help to translate */
+    <!-- Comment meant to help to translate -->
     <string name="settings_title_cycling_speed">Cycling speed</string>
 
 You have been provided with the files used for the English translation of the app. Your task is to translate the 'Translation' bit. Modify the file directly and adjust what's before the </string> tag. 
 So the above translated to Vietnamese would be:
 
-    <!-- Comment meant to help to translate */
+    <!-- Comment meant to help to translate -->
     <string name="settings_title_cycling_speed">Tốc độ xe đạp</string>
 
 If it's unclear what the context of the 'key' and the comment doesn't help, please let us know.
