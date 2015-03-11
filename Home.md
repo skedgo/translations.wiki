@@ -31,7 +31,7 @@ You are very welcome to contribute.
 
 
 #Translating instructions
-## Translating file for iOS
+## Translating for iOS
 
 The files are a list of items which need to be translated where each item has the following structure:
 
@@ -51,27 +51,6 @@ So the above translated to German would be:
     "Add vehicle" = "Fahrzeug hinzufügen";
 
 If it's unclear what the context of the 'Internal Key' and the comment doesn't help, please let us know.
-
-## Translating file for Android
-
-The files are a list of items which need to be translated where each item has the following structure:
-
-    <!-- Comment meant to help to translate -->
-    <string name="key">Translation</string>
-
-For example:
-
-    <!-- Comment meant to help to translate -->
-    <string name="settings_title_cycling_speed">Cycling speed</string>
-
-You have been provided with the files used for the English translation of the app. Your task is to translate the 'Translation' bit. Modify the file directly and adjust what's before the </string> tag. 
-So the above translated to Vietnamese would be:
-
-    <!-- Comment meant to help to translate -->
-    <string name="settings_title_cycling_speed">Tốc độ xe đạp</string>
-
-If it's unclear what the context of the 'key' and the comment doesn't help, please let us know.
-
 
 ## Translating formats and percentage signs
 
@@ -114,6 +93,28 @@ Where placeholders are using curly braces and numbering begins at 0 (!):
     stay.on.<vehicle>.at.<from>.to.<to>=Stay on {0} at {1} to {2}
 
 **Note**: .properties files must be in ISO-8859-1. You can create the files in UTF-8 and use `native2ascii` to convert them or just append to '.utf8' to the filename, to indicate to us that it needs conversion.
+## Translating for Android
+
+The files are a list of items which need to be translated where each item has the following structure:
+
+    <!-- Comment meant to help to translate -->
+    <string name="key">Translation</string>
+
+For example:
+
+    <!-- Comment meant to help to translate -->
+    <string name="settings_title_cycling_speed">Cycling speed</string>
+
+You have been provided with the files used for the English translation of the app. Your task is to translate the 'Translation' bit. Modify the file directly and adjust what's before the </string> tag. 
+So the above translated to Vietnamese would be:
+
+    <!-- Comment meant to help to translate -->
+    <string name="settings_title_cycling_speed">Tốc độ xe đạp</string>
+
+If it's unclear what the context of the 'key' and the comment doesn't help, please let us know.
+
+
+
 
 
 # Tips and trips
