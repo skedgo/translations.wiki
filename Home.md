@@ -3,9 +3,11 @@ Translations
 
 Translation files used across the SkedGo family of products
 
-You are very welcome to contribute:
+You are very welcome to contribute. 
 
-1. Go to a file in your language folder (de, en, es, fi, .etc)
+# For those NOT familiar with version control by git
+
+1. Go to a file in your language folder (de, en, es, fi, .etc) on this website.
 
 2. Edit a file by clicking the Edit icon
 ![Imgur](http://i.imgur.com/skinRij.png?1)
@@ -20,7 +22,11 @@ You are very welcome to contribute:
 ![Imgur](http://i.imgur.com/F9AyC1L.png)
 
 
-# Translating .strings files
+# For those using Git
+
+1. Fork this repository (button in top right of this page)
+2. Edit the file in your fork
+3. Submit a pull request
 
 ## Opening the file
 
