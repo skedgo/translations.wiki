@@ -22,18 +22,16 @@ You are very welcome to contribute.
 ![Imgur](http://i.imgur.com/F9AyC1L.png)
 
 
-# For those using Git
+# For those familiar with Git
 
 1. Fork this repository (button in top right of this page)
 2. Edit the file in your fork
 3. Submit a pull request
 
-## Opening the file
-
-Open the file in a plain text editor. Not Word or Pages but one which can modify plain text files like Notepad or TextEdit.
 
 
-## Translating the file
+#Translating instructions
+## Translating file for iOS
 
 The files are a list of items which need to be translated where each item has the following structure:
 
@@ -53,6 +51,26 @@ So the above translated to German would be:
     "Add vehicle" = "Fahrzeug hinzufügen";
 
 If it's unclear what the context of the 'Internal Key' and the comment doesn't help, please let us know.
+
+## Translating file for Android
+
+The files are a list of items which need to be translated where each item has the following structure:
+
+    <!-- Comment meant to help to translate */
+    <string name="key">Translation</string>
+
+For example:
+
+    <!-- Comment meant to help to translate */
+    <string name="settings_title_cycling_speed">Cycling speed</string>
+
+You have been provided with the files used for the English translation of the app. Your task is to translate the 'Translation' bit. Modify the file directly and adjust what's before the </string> tag. 
+So the above translated to Vietnamese would be:
+
+    <!-- Comment meant to help to translate */
+    <string name="settings_title_cycling_speed">Tốc độ xe đạp</string>
+
+If it's unclear what the context of the 'key' and the comment doesn't help, please let us know.
 
 
 ## Translating formats and percentage signs
