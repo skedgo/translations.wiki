@@ -4,13 +4,20 @@ Translations
 Translation files used across the SkedGo family of products
 
 You are very welcome to contribute:
+
 1. Go to a file in your language folder (de, en, es, fi, .etc)
+
 2. Edit a file by clicking the Edit icon
-[Imgur](http://i.imgur.com/skinRij.png?1)
+![Imgur](http://i.imgur.com/skinRij.png?1)
 
+3. Click on Propose Change 
+![Imgur](http://i.imgur.com/id5ut0B.png)
 
-3. Submit a pull request
+4. Click on Pull Request
+![Imgur](http://i.imgur.com/11v15V1.png)
 
+5. Click on Pull Request another time
+![Imgur](http://i.imgur.com/F9AyC1L.png)
 
 
 # Translating .strings files
