@@ -106,7 +106,7 @@ For example:
     <!-- Comment meant to help to translate -->
     <string name="settings_title_cycling_speed">Cycling speed</string>
 
-You have been provided with the files used for the English translation of the app. Your task is to translate the 'Translation' bit. Modify the file directly and adjust what's before the \'</string> tag. 
+You have been provided with the files used for the English translation of the app. Your task is to translate the 'Translation' bit. Modify the file directly and adjust what's before the <notextile></string></notextile> tag. 
 So the above translated to Vietnamese would be:
 
     <!-- Comment meant to help to translate -->
