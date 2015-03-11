@@ -108,7 +108,7 @@ For example:
 
 You have been provided with the files used for the English translation of the app. Your task is to translate the 'Translation' bit. Modify the file directly and adjust what's before the
 
- </string> tag. 
+    </string> tag. 
 
 So the above translated to Vietnamese would be:
 
