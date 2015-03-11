@@ -30,8 +30,8 @@ You are very welcome to contribute.
 
 
 
-#Translating instructions
-## Translating for iOS
+#Translation instructions
+## Translation for iOS
 
 The files are a list of items which need to be translated where each item has the following structure:
 
@@ -81,7 +81,7 @@ Could be translated as:
 (Note that the semicolon after %2$@ is part of the translation, i.e., it will be visible in the app.)
 
 
-# Translating .properties files
+## Translating .properties files
 
 The .properties files follow a similar mechanism but have the structure
 
@@ -93,9 +93,10 @@ Where placeholders are using curly braces and numbering begins at 0 (!):
     stay.on.<vehicle>.at.<from>.to.<to>=Stay on {0} at {1} to {2}
 
 **Note**: .properties files must be in ISO-8859-1. You can create the files in UTF-8 and use `native2ascii` to convert them or just append to '.utf8' to the filename, to indicate to us that it needs conversion.
-## Translating for Android
 
-The files are a list of items which need to be translated where each item has the following structure:
+## Translating for Android
+The file to translate is android_localizable_strings.xml
+The file are a list of items which need to be translated where each item has the following structure:
 
     <!-- Comment meant to help to translate -->
     <string name="key">Translation</string>
@@ -112,6 +113,8 @@ So the above translated to Vietnamese would be:
     <string name="settings_title_cycling_speed">Tốc độ xe đạp</string>
 
 If it's unclear what the context of the 'key' and the comment doesn't help, please let us know.
+
+
 
 
 
